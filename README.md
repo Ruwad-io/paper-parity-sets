@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/parity-sets. This repository is kept as a read-only archive.
+
 # Vertex sets with prescribed induced-degree parities: the optimal lower bound 2^(n/2)
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
